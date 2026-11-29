@@ -1,10 +1,10 @@
 // Sidebar taps don't open the keyboard (General Fixes library).
 //
-// After a click on a row, folder arrow or segment, SilverBullet's navigator hands
-// focus back to the panel's filter field so keyboard navigation keeps working
-// (onTreeRowClick, toggleExpanded and pickSegment in client/navigator/ui/). On a
-// touch screen the field never had focus, so this focuses it fresh and the keyboard
-// opens: for a moment when the tap opens a page, for good when it doesn't.
+// After a click on a folder arrow, a row that doesn't open a page, or a segment,
+// SilverBullet's navigator hands focus back to the panel's filter field so keyboard
+// navigation keeps working (onTreeRowClick, toggleExpanded and pickSegment in
+// client/navigator/ui/). On a touch screen the field never had focus, so this
+// focuses it fresh and the keyboard opens.
 // SilverBullet's own rule for its pickers (shouldFocusModalFilter in
 // client/lib/mobile.ts) skips programmatic focus on touch screens; these calls don't
 // check it. This applies the same rule to docked panels: after a touch anywhere but

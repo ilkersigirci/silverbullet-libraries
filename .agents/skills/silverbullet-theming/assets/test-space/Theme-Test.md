@@ -90,10 +90,10 @@ Plain fence without a language, with a very long line that should scroll or wrap
 
 ## Lua
 
-Inline expression: ${1 + 1}, page count: ${#query[[from index.tag "page"]]}
+Inline expression: ${1 + 1}, page count: ${#query[[from index.pages()]]}
 
 ${widgets.commandButton("System: Reload")}
 
-${query[[from index.tag "page" select {name = name, modified = lastModified} limit 3]]}
+${query[[from p = index.pages() order by p.lastModified desc limit 3 select {page = markdown.link(p.name), modified = p.lastModified}]]}
 
 [^1]: The footnote text.

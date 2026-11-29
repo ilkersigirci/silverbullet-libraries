@@ -1,7 +1,13 @@
 # silverbullet-libraries
 
-This is a collection of SilverBullet libraries to customize your SilverBullet experience.
+SilverBullet 3 libraries. To add them, open **Workbench → Libraries** and add this repository:
 
-To add this repo to `SilverBullet`, run the `Library: Add Repository` command and enter following uri
+```
+github:ilkersigirci/silverbullet-libraries@main/Library/Repository/ilkersigirci.md
+```
 
-github:ilkersigirci/silverbullet-libraries/REPO.md
+- [Baseline](Library/ilkersigirci/Themes/Baseline.md): a light and dark theme pair ported from the Obsidian Baseline theme. Installs Fira Code with it.
+- [Fira Code](Library/ilkersigirci/Fonts/FiraCode.md): a code font with programming ligatures.
+- [General Fixes](Library/ilkersigirci/GeneralFixes.md): workarounds for SilverBullet bugs.
+
+Pages live under `Library/`, at the path they install to in a space.

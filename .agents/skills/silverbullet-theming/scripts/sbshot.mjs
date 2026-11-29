@@ -8,7 +8,8 @@
 // Options (actions run in the order given, after the page settles):
 //   --base URL          SB root including any URL prefix (env SB_BASE, default http://127.0.0.1:3399)
 //   --page NAME         page to open (default index)
-//   --scheme S          light | dark (default light); SB follows prefers-color-scheme
+//   --scheme S          light | dark (default light): the browser's preference, which picks
+//                       SilverBullet Light or Dark only while no theme is set
 //   --size WxH          viewport (default 1440x900); width < 700 emulates a phone (touch, 2x)
 //   --wait MS           settle time after load for index, Lua widgets, styles and fonts (default 6000)
 //   --press KEY         press a key or chord, e.g. Control+k        (repeatable)
