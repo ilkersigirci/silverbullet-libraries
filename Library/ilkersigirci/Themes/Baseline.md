@@ -37,7 +37,9 @@ These apply while a Baseline theme is active. They use SilverBullet's [theme var
   --editor-panels-bottom-background-color: var(--baseline-chrome);
   --modal-background-color: var(--root-background-color);
 
-  /* Code, quotes, frontmatter and table headers as quiet blocks */
+  /* Code, quotes, frontmatter and table headers as quiet blocks. --baseline-block is
+     translucent: the editor draws selections under the lines, so an opaque line
+     background would hide them. */
   --editor-code-background-color: var(--baseline-block);
   --editor-blockquote-background-color: var(--baseline-block);
   --editor-blockquote-color: var(--root-color);

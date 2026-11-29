@@ -16,7 +16,7 @@ html {
   /* Baseline's greys: the page card, the chrome around it and quiet blocks */
   --root-background-color: #161616;
   --baseline-chrome: #1c1c1c;
-  --baseline-block: #181818;
+  --baseline-block: rgb(255 255 255 / 0.009); /* about #181818 on the card */
   --ui-surface-border-color: #292929;
   --subtle-background-color: rgb(255 255 255 / 0.05);
   --root-color: #c1c1c1;

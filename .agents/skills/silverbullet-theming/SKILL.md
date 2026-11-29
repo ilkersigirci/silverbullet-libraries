@@ -53,6 +53,7 @@ From lowest to highest precedence: core CSS (`:where(html)` defaults), the chose
 - **Sidebar edge lines:** core draws a border between each sidebar and the editor with `--ui-surface-border-color` on internal classes, and no variable controls it. `#sb-main > :not(#sb-editor) { border-color: transparent; }` clears it with stable ids, but relies on the side panels being children of `#sb-main`, which is structure the docs call internal: re-check it on upgrades.
 - **Margins on `#sb-editor`:** core sets `height: 100%`, so also set `height: auto`, or the bottom margin falls off-screen.
 - **Dark modals** default to `--panel-background-color`. A theme that changes the panel color should set `--modal-background-color` too.
+- **Backgrounds of editor lines must be translucent** (code, quotes, frontmatter, admonitions). CodeMirror draws the selection under the lines, so an opaque background hides it; core mixes these colors with `transparent`. For a fixed grey, use black or white at a low alpha that lands on it over the page color.
 - **Keywords** in code have no variable; SB only bolds them.
 - **Iframes** (Mermaid, HTML widgets, document editors) are separate documents that `space-style` doesn't reach.
 - **CodeMirror virtualises lines:** only visible lines exist in the DOM, so probe after scrolling.
