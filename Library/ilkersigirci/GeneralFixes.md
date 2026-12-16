@@ -41,4 +41,11 @@ end
 #sb-main .cm-editor .cm-line.sb-header-inside {
   text-indent: calc(-1 * (var(--sb-indent) + min(var(--sb-header-hang), max(0px, (100cqi - var(--editor-width) - 16px) / 2) + 20px)));
 }
+
+/* Inline flex drops the whitespace-only anonymous item after the marks.
+   Keep the slot width and alignment while giving that space a caret box. */
+#sb-main .cm-editor .sb-header-mark-slot {
+  display: inline-block;
+  text-align: right;
+}
 ```
